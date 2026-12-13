@@ -1,0 +1,56 @@
+{
+  "author": {
+    "id": "au-mwxs4qg1v75i",
+    "keyId": "8596438f3c87",
+    "name": "神秘大肥鱼"
+  },
+  "category": "舰船",
+  "changelog": "",
+  "conflicts": [],
+  "delisted": false,
+  "description": "米玛塔尔联合大肥鱼研究所基于冥府级重新开发的冥王级超级航母！更强的属性！能释放10组重型铁骑舰载机",
+  "displayName": "冥王级超级航母",
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.23/evejs-mingwang-class-1.2.23.zip"
+    }
+  ],
+  "evejsVersions": [
+    "261125.3",
+    "261126.2"
+  ],
+  "featured": false,
+  "highlights": [
+    "船型：`990017`，克隆自冥府级 `22852`，分组 `659`（超级航母），外观/涂装映射冥府级。",
+    "定位：XL 超大型旗舰，8 高 / 8 中 / 8 低，3 个超大型改装件槽；结构 110 万 / 装甲 150 万 / 护盾 245 万 / 电容 300 万。",
+    "加成面板：`24314`（米玛塔尔航空母舰操作）与 `24312`（加达里航空母舰操作）两套每级条目 + 12 条特有加成；铁骑舰载机伤害/速度、跃迁核心强度、护盾抗性、指挥脉冲波、目标照明与 ECM 脉冲波、爆炸速度/半径、跟踪/最佳/失准。",
+    "铁骑挂舱：10 管 **5×2**（上排 1–5、下排 6–10），每管一个满编中队；单管 86×196 原版尺寸，整窗滚轮上下翻；满编绿环、空管「打开」。",
+    "挂舱布局：站内挂舱区保持原版 216 高度，网格用滚轮翻第二排，下方 `fighter bay` 物品列表拿到完整高度；出站自动展开成两排同时可见。",
+    "卸载不会丢铁骑：从管位卸下的中队进入 fighter bay（`flag 158`），显示在十管网格下方的物品列表里，可直接拖回空管或重新装填。",
+    "图标与卡顿修复：恢复原版圆形编队图标，不再在卸载/重装后出现小图标；空管重复通知不会再触发 `KeyError` 卡住窗口。",
+    "结算：每级加成按角色实际技能等级缩放；跃迁核心强度 `104=250` 固定值；护盾抗性 `2381=-8`（负值为抗性变好）；爆炸速度 `847=75` / 半径 `848=-75` 固定；铁骑应用 `2378=-15`（负值缩小爆炸半径）；跟踪/最佳/失准走空闲槽每级缩放。",
+    "客户端：`types` / `typedogma` / `typelist` / 本地化 / `infobubbles` / `skins` / `dogmaeffects` / `requiredskillsfortypes` 由 `tools/patch-client.js` 幂等打入；写入后用 `tools/verify-client.js` 回读核对。",
+    "服务端：`loader.js` 启动时向 `referenceData` 注入 `itemTypes` / `shipTypes` / `typeDogma` / `shipDogmaAttributes`；不直接改服务端静态文件。",
+    "依赖：`evejs-dafeiyu-armory` 2.2.0（`loadAfter`），武装库负责五件配套装备与统一客户端基线。"
+  ],
+  "history": [],
+  "id": "evejs-mingwang-class",
+  "publishedAt": "2026-12-13",
+  "readme": [
+    "米玛塔尔联合大肥鱼研究所基于冥府级改造的超级航母。双技能加成（米玛塔尔/加达里航空母舰操作）：铁骑舰载机伤害、速度、跃迁核心强度、护盾抗性、指挥脉冲波、目标照明与 ECM 脉冲波、爆炸半径/速度、跟踪/最佳/失准按技能等级结算；特有：联网感应器阵列、脉冲波投射器、双指挥脉冲波、500% 指挥脉冲波范围、轻重铁骑、导管跳跃、1000% 甲板/护盾扩展、5x 侵噬周期。船体 245 万护盾 / 150 万装甲 / 110 万结构、300 万电容、1800 速度、30AU/s、5000km 锁定、40 目标、8/8/8 槽、3 超大型改装、十管铁骑挂舱 5×2 UI。1.2.7 挂舱两排 412 全显。1.2.10 修窗口加载报错。1.2.11-1.2.13 装卸铁骑后管位与计数实时刷新（服务端按原版补推 OnFighterTubeContentUpdate/Empty/TaskStatus）。1.2.14 修复客户端 ShipFighterState 的 __notifyevents__ 退化。1.2.15 修好无法起跳：104 跃迁强度 250 → 0。 1.2.16 跃迁核心强度改走 105 负值 + 效果 670（104=-50），真免疫且能起跳。 1.2.17 修正：底船 6594 与 6592 各 +50，105 改 -150，104 落到 -50。 1.2.18 导航对齐设计文档：最大速度 1800 m/s、跃迁速度 30 AU/s。"
+  ],
+  "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
+  "requiresRestart": true,
+  "sha256": "346ec0085b30ec1839d14351a9518f936b25daf92f3599326d94836ed00be3d7",
+  "sizeBytes": 619090,
+  "tags": [
+    "舰船",
+    "超级航母",
+    "米玛塔尔",
+    "加达里",
+    "旗舰"
+  ],
+  "version": "1.2.23"
+}
