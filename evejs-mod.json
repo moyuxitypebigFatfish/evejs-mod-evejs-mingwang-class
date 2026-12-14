@@ -5,16 +5,16 @@
     "name": "神秘大肥鱼"
   },
   "category": "玩法",
-  "changelog": "修复了一点点脉冲波的问题，目前属于应该是能用了，但还有点问题",
+  "changelog": "修复了一点id问题",
   "conflicts": [],
   "delisted": false,
-  "description": "米玛塔尔联合大肥鱼研究所基于冥府级改造的超级航母。双技能加成（米玛塔尔/加达里航空母舰操作）：铁骑舰载机伤害、速度、跃迁核心强度、护盾抗性、指挥脉冲波、目标照明与 ECM 脉冲波、爆炸半径/速度、跟踪/最佳/失准按技能等级结算；特有：联网感应器阵列、脉冲波投射器、双指挥脉冲波、500% 指挥脉冲波范围、轻重铁骑、导管跳跃、1000% 甲板/护盾扩展、5x 侵噬周期。船体 245 万护盾 / 150 万装甲 / 110 万结构、300 万电容、1800 速度、30AU/s、5000km 锁定、40 目标、8/8/8 槽、3 超大型改装、十管铁骑挂舱 5×2 UI。1.2.7 挂舱两排 412 全显。1.2.10 修窗口加载报错。1.2.11-1.2.13 装卸铁骑后管位与计数实时刷新（服务端按原版补推 OnFighterTubeContentUpdate/Empty/TaskStatus）。1.2.14 修复客户端 ShipFighterState 的 __notifyevents__ 退化。1.2.15 修好无法起跳：104 跃迁强度 250 → 0。 1.2.16 跃迁核心强度改走 105 负值 + 效果 670（104=-50），真免疫且能起跳。 1.2.17 修正：底船 6594 与 6592 各 +50，105 改 -150，104 落到 -50。 1.2.18 导航对齐设计文档：最大速度 1800 m/s、跃迁速度 30 AU/s。 1.2.23 铁骑每级加成减半：米玛塔尔航母操作 伤害 100→50%、速度 50→25%；加达里航母操作 伤害 100→50%、速度 50→25%。 1.2.24 内置船用脉冲波服务端补丁（842 组，仅 261126.2 基线，哈希不符自动跳过）。",
+  "description": "米玛塔尔联合大肥鱼研究所基于冥府级重新开发的冥王级超级航母！更强的属性！能释放10组重型铁骑舰载机",
   "displayName": "冥王级超级航母",
   "downloadUrls": [
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.25/evejs-mingwang-class-1.2.25.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.28/evejs-mingwang-class-1.2.28.zip"
     }
   ],
   "evejsVersions": [
@@ -38,22 +38,20 @@
   ],
   "history": [],
   "id": "evejs-mingwang-class",
-  "publishedAt": "2026-12-13",
+  "publishedAt": "2026-12-14",
   "readme": [
-    "米玛塔尔共和国联合大肥鱼研究所，基于冥府级改造的双系超级航母。"
+    "双技能加成（米玛塔尔/加达里航空母舰操作）：铁骑舰载机伤害、速度、跃迁核心强度、护盾抗性、指挥脉冲波、目标照明与 ECM 脉冲波、爆炸半径/速度、跟踪/最佳/失准按技能等级结算；特有：联网感应器阵列、脉冲波投射器、双指挥脉冲波、500% 指挥脉冲波范围、轻重铁骑、导管跳跃、1000% 甲板/护盾扩展、5x 侵噬周期。船体 245 万护盾 / 150 万装甲 / 110 万结构、300 万电容、1800 速度、30AU/s、5000km 锁定、40 目标、8/8/8 槽、3 超大型改装、十管铁骑挂舱 5×2 UI。1.2.7 挂舱两排 412 全显。1.2.10 修窗口加载报错。"
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
   "requiresRestart": true,
-  "sha256": "e2a9b3ffa1664400c94d67073fe2488e0921c34638c2c54a99bc2df020f387e7",
-  "sizeBytes": 651959,
+  "sha256": "a2905d3631e31d630bad09290e0013b6ab9f5b6f2ced0832a08a2040d250ddf2",
+  "sizeBytes": 640601,
   "tags": [
     "舰船",
     "超级航母",
     "米玛塔尔",
     "加达里",
-    "旗舰",
-    "新船",
-    "冥王级"
+    "旗舰"
   ],
-  "version": "1.2.25"
+  "version": "1.2.28"
 }
