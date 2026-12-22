@@ -5,7 +5,7 @@
     "name": "神秘大肥鱼"
   },
   "category": "玩法",
-  "changelog": "修复了一点id问题",
+  "changelog": "修复了一些bug",
   "conflicts": [],
   "delisted": false,
   "description": "米玛塔尔联合大肥鱼研究所基于冥府级重新开发的冥王级超级航母！更强的属性！能释放10组重型铁骑舰载机",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.28/evejs-mingwang-class-1.2.28.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.30/evejs-mingwang-class-1.2.30.zip"
     }
   ],
   "evejsVersions": [
@@ -38,14 +38,14 @@
   ],
   "history": [],
   "id": "evejs-mingwang-class",
-  "publishedAt": "2026-12-14",
+  "publishedAt": "2026-12-22",
   "readme": [
     "双技能加成（米玛塔尔/加达里航空母舰操作）：铁骑舰载机伤害、速度、跃迁核心强度、护盾抗性、指挥脉冲波、目标照明与 ECM 脉冲波、爆炸半径/速度、跟踪/最佳/失准按技能等级结算；特有：联网感应器阵列、脉冲波投射器、双指挥脉冲波、500% 指挥脉冲波范围、轻重铁骑、导管跳跃、1000% 甲板/护盾扩展、5x 侵噬周期。船体 245 万护盾 / 150 万装甲 / 110 万结构、300 万电容、1800 速度、30AU/s、5000km 锁定、40 目标、8/8/8 槽、3 超大型改装、十管铁骑挂舱 5×2 UI。1.2.7 挂舱两排 412 全显。1.2.10 修窗口加载报错。"
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
   "requiresRestart": true,
-  "sha256": "a2905d3631e31d630bad09290e0013b6ab9f5b6f2ced0832a08a2040d250ddf2",
-  "sizeBytes": 640601,
+  "sha256": "f0a5ddf739f069e18a19c39120c0c3c7377f7bb50e467ff2765b26554d426ebe",
+  "sizeBytes": 640784,
   "tags": [
     "舰船",
     "超级航母",
@@ -53,5 +53,5 @@
     "加达里",
     "旗舰"
   ],
-  "version": "1.2.28"
+  "version": "1.2.30"
 }
