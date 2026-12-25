@@ -5,7 +5,7 @@
     "name": "神秘大肥鱼"
   },
   "category": "玩法",
-  "changelog": "修复加成问题",
+  "changelog": "适配了1223版本",
   "conflicts": [],
   "delisted": false,
   "description": "米玛塔尔联合大肥鱼研究所基于冥府级重新开发的冥王级超级航母！更强的属性！能释放10组重型铁骑舰载机",
@@ -14,12 +14,14 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.32/evejs-mingwang-class-1.2.32.zip"
+      "url": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class/releases/download/v1.2.35/evejs-mingwang-class-1.2.35.zip"
     }
   ],
   "evejsVersions": [
     "261125.3",
-    "261126.2"
+    "261126.2",
+    "261223.2",
+    "261223.x"
   ],
   "featured": false,
   "highlights": [
@@ -33,19 +35,19 @@
     "结算：每级加成按角色实际技能等级缩放；跃迁核心强度基础 `104=0`/`105=0`，米玛塔尔/加达里两条航母操作各挂 `2392=-25`/`2382=-25` 每级，5 级合计 `104=-250`（负值越高越强，等效强度 250）；护盾抗性 `2381=-8`（负值为抗性变好）；爆炸速度 `847=75` / 半径 `848=-75` 固定；铁骑应用 `2378=-15`（负值缩小爆炸半径）；跟踪/最佳/失准走空闲槽每级缩放。",
     "客户端：`types` / `typedogma` / `typelist` / 本地化 / `infobubbles` / `skins` / `dogmaeffects` / `requiredskillsfortypes` 由 `tools/patch-client.js` 幂等打入；写入后用 `tools/verify-client.js` 回读核对。",
     "服务端：`loader.js` 启动时向 `referenceData` 注入 `itemTypes` / `shipTypes` / `typeDogma` / `shipDogmaAttributes`；不直接改服务端静态文件。",
-    "船用脉冲波（可选）：`server-patch/superweaponRuntime.patched.js` 由 `loader.js` 通过 `__evejsMods.register` 注入到 `server/src/space/modules/superweapons/superweaponRuntime.js`，只在 261126.2 基线（`4ce955…`）或已打补丁（`81bc1c…`）时生效；其他版本自动跳过。没有它时，842 组脉冲波只扣燃料、不出 AOE。",
+    "船用脉冲波（可选）：`loader.js` 在 `__evejsMods.register` 阶段对 `server/src/space/modules/superweapons/superweaponRuntime.js` 做结构注入（不再携带整文件补丁），同时兼容 261223.2 与 261126.2；缺少 842 组脉冲波效果的版本自动跳过。没有它时，842 组脉冲波只扣燃料、不出 AOE。",
     "依赖：`evejs-dafeiyu-armory` 2.2.0（`loadAfter`），武装库负责五件配套装备与统一客户端基线。"
   ],
   "history": [],
   "id": "evejs-mingwang-class",
-  "publishedAt": "2026-12-23",
+  "publishedAt": "2026-12-25",
   "readme": [
     "双技能加成（米玛塔尔/加达里航空母舰操作）：铁骑舰载机伤害、速度、跃迁核心强度、护盾抗性、指挥脉冲波、目标照明与 ECM 脉冲波、爆炸半径/速度、跟踪/最佳/失准按技能等级结算；特有：联网感应器阵列、脉冲波投射器、双指挥脉冲波、500% 指挥脉冲波范围、轻重铁骑、导管跳跃、1000% 甲板/护盾扩展、5x 侵噬周期。船体 245 万护盾 / 150 万装甲 / 110 万结构、300 万电容、1800 速度、30AU/s、5000km 锁定、40 目标、8/8/8 槽、3 超大型改装、十管铁骑挂舱 5×2 UI。1.2.7 挂舱两排 412 全显。1.2.10 修窗口加载报错。"
   ],
   "repo": "https://github.com/moyuxitypebigFatfish/evejs-mod-evejs-mingwang-class",
   "requiresRestart": true,
-  "sha256": "bdd02d3a73423b60a500c506781fdb8e9ef6c43196e44febf0aed0769297f55d",
-  "sizeBytes": 645191,
+  "sha256": "7396b2389cfa2aab78ae7ad82eba8df9c2d54f52b496d248b1fcb819ae6c8d14",
+  "sizeBytes": 154816,
   "tags": [
     "舰船",
     "超级航母",
@@ -53,5 +55,5 @@
     "加达里",
     "旗舰"
   ],
-  "version": "1.2.32"
+  "version": "1.2.35"
 }
